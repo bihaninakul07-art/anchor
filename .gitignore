@@ -1,0 +1,26 @@
+# Secrets and local runtime data
+.env
+.env.*
+!.env.example
+data/
+uploads/
+*.zip
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+tests/
+
+# Generated exports
+*.docx
+*.csv
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
